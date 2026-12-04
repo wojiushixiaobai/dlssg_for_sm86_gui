@@ -3,10 +3,10 @@
   "source_repository": "https://github.com/sdli1995/dlssg_for_sm86",
   "hash_algorithm": "SHA-256",
   "git_object_integrity": "SHA-1 of blob header and bytes verified against each tree entry",
-  "tag_count": 10,
-  "file_count": 439,
-  "unique_blob_count": 181,
-  "proxy_fingerprint_count": 96,
+  "tag_count": 11,
+  "file_count": 505,
+  "unique_blob_count": 204,
+  "proxy_fingerprint_count": 102,
   "ambiguous_proxy_fingerprints": {},
   "runtime_fingerprints": {
     "0.4.0": {
@@ -26,6 +26,12 @@
       "dlssg_sm86/kernels/fg_kernels.dll": "9882a01f30dd65f36ea1fc6223827e6f86679b99eb09e108eacc51556eea4e18",
       "dlssg_sm86/runtime/nvngx_dlssg.dll": "cadee1aa6db3907babdc3285da2aebc4553d92b89c38ba3eae8abd8bba1bea72",
       "dlssg_sm86/xefg/xefg_kernels.dll": "1d9719d347e423b59400f5912fea87e6c801932810b79e74921b1a30ba7b5318"
+    },
+    "0.4.3": {
+      "dlssg_sm86/backend/sm86_backend.dll": "bc2cb4a266c8248cf77c02eddb2da6f32a04b3f52f7c5d339403dad84a3da10f",
+      "dlssg_sm86/kernels/fg_kernels.dll": "d57cbe0edb456da92fe61220a881b176e2d88190c1e4723f846842205dfa3bbf",
+      "dlssg_sm86/runtime/nvngx_dlssg.dll": "cadee1aa6db3907babdc3285da2aebc4553d92b89c38ba3eae8abd8bba1bea72",
+      "dlssg_sm86/xefg/xefg_kernels.dll": "ffe687a1d9fb68ccecc6a57fe98ab48be317a81a01dd3d51af085c12b77a6b6d"
     }
   },
   "tags": [
@@ -3350,6 +3356,499 @@
           "size": 815240,
           "sha256": "8363e97250f1f4345cbf3e75344a5508262c9bbafea5ad7a7f0e2ed97742369a",
           "proxy_version": "0.4.2"
+        }
+      ]
+    },
+    {
+      "tag": "0.4.3",
+      "tag_object": "75f8cd65fa45a2166b50879c18c57d7f3d03f33c",
+      "commit": "75f8cd65fa45a2166b50879c18c57d7f3d03f33c",
+      "files": [
+        {
+          "path": "MANUAL.en.html",
+          "mode": "100644",
+          "git_blob": "7e57d4966918f352a95a9ea8ec62d8c061a42a26",
+          "size": 38420,
+          "sha256": "dbb343bc179154eac54ec9c6d195d3ea4108c69a754b6a9dcf7029cdcd94f8c1"
+        },
+        {
+          "path": "MANUAL.html",
+          "mode": "100644",
+          "git_blob": "6d9be1845d84f5a3cc8ec204466deda0fd23dc5a",
+          "size": 36501,
+          "sha256": "04b2ee12d36b5cfaae9a637500f6a7b44ea4d86c8292cfbac9dd384761a26579"
+        },
+        {
+          "path": "README.en.md",
+          "mode": "100644",
+          "git_blob": "39534c7a8e13c1812ee357f30313f58fe46676ff",
+          "size": 36104,
+          "sha256": "c137f141183473cac29de5ab1b9aa56f3779d959122fdfe7c89e1234ed2047af"
+        },
+        {
+          "path": "README.md",
+          "mode": "100644",
+          "git_blob": "ca8d53f2a7f0fa0f7e109d01026dccba1a9bb152",
+          "size": 40731,
+          "sha256": "e47c9228c312bfcdebcae20acd424eddeb048a1861d0a35500aab9d60bc3aac8"
+        },
+        {
+          "path": "THIRD_PARTY_NOTICES.txt",
+          "mode": "100644",
+          "git_blob": "ca5f26ca94e06be335ce9a78a30be73eabdc8d92",
+          "size": 11299,
+          "sha256": "4963071aad4988b4b2323a35eb36ae0fbb23faba3d50be03cf0d85313f5206b9"
+        },
+        {
+          "path": "alternatives/README.md",
+          "mode": "100644",
+          "git_blob": "0278b151299297cd02f857cea6f4da0b3e7a4cc2",
+          "size": 3462,
+          "sha256": "1a5575e4c01a69a7438c971d45a6685b1ba4891bbb5cb02e5aa57b02fa8fd05f"
+        },
+        {
+          "path": "alternatives/d3d12.dll",
+          "mode": "100644",
+          "git_blob": "914999aad8e6fb6c75a58e628f5c598cd312c5b6",
+          "size": 877808,
+          "sha256": "606c2a0ac30a5ae84c880b591148efea58d0215b23adeea84685b74a0b86e8c4",
+          "proxy_version": "0.4.3"
+        },
+        {
+          "path": "alternatives/dbghelp.dll",
+          "mode": "100644",
+          "git_blob": "8bfb43aed4ece5d88c9dbf1af2caf37394b9b8fe",
+          "size": 895216,
+          "sha256": "3d5cdfa3ac304d11e3dd660fec7d79ea748ee5728de8a4be46378a2a4b966b88",
+          "proxy_version": "0.4.3"
+        },
+        {
+          "path": "alternatives/dinput8.dll",
+          "mode": "100644",
+          "git_blob": "969634ad99d2192f6da4533b92f55824e06db2e5",
+          "size": 876784,
+          "sha256": "2665009c2c35e8dc54f90da2c593a47d0ecfe53ec5321d8c54ae6dd4a8f9a156",
+          "proxy_version": "0.4.3"
+        },
+        {
+          "path": "alternatives/dxgi.dll",
+          "mode": "100644",
+          "git_blob": "153e3bbbae4f30d92425dbfea0aaa22110bbdca4",
+          "size": 877808,
+          "sha256": "48e80b6d12b1c0ab9f999e5cdf3c114dfe9307375c88cb12da89deacaa93c75b",
+          "proxy_version": "0.4.3"
+        },
+        {
+          "path": "alternatives/winmm.dll",
+          "mode": "100644",
+          "git_blob": "e86f1b65965a6a307ed20b66641bba8e09401d26",
+          "size": 888560,
+          "sha256": "4280a3feef70d8bdfbbb4cccaaba4b9b9f281acfd406618842b633c84ed95734",
+          "proxy_version": "0.4.3"
+        },
+        {
+          "path": "archive/.DS_Store",
+          "mode": "100644",
+          "git_blob": "0c3bd20e13916358a1d70a527c49f568e278112f",
+          "size": 8196,
+          "sha256": "f283782a5a06efee05e33b866f4b69bf9b096f5a796da7546ff5af8aedcd111c"
+        },
+        {
+          "path": "archive/0.1.0/README.en.md",
+          "mode": "100644",
+          "git_blob": "2ea8312265ea7aaa41724fddf6011fb8c90b71dc",
+          "size": 11756,
+          "sha256": "101282be1e64ffc98554d9c77813aba91f81af941cade9526aaa171a104c82de"
+        },
+        {
+          "path": "archive/0.1.0/README.md",
+          "mode": "100644",
+          "git_blob": "147eee3daa3fb6b96c207a6e8839eabe04c8167b",
+          "size": 11564,
+          "sha256": "454eb6ac6e84a119ae0f53b6a67b83e4cbb3ac748fcf9fcfaa065cd7f22a3893"
+        },
+        {
+          "path": "archive/0.1.0/THIRD_PARTY_NOTICES.txt",
+          "mode": "100644",
+          "git_blob": "5463da38b9b96004de93fea251b82399d2dbc79d",
+          "size": 2081,
+          "sha256": "71435db5b43c8d5846a1897e1d7dc4e09bb225f4d94abe6a25f7cf6935b92470"
+        },
+        {
+          "path": "archive/0.1.0/dlssg_sm86.ini",
+          "mode": "100644",
+          "git_blob": "dc1cdeea47449a6e24096bd30eb0cbe68148f657",
+          "size": 1459,
+          "sha256": "77a698310818b90039b72c61331cb50e7fc6692eff220ca9eb14c494998c96b8"
+        },
+        {
+          "path": "archive/0.1.0/version.dll",
+          "mode": "100644",
+          "git_blob": "2fd84cc35dcab16fa7a58321d6b4e1b4141145c3",
+          "size": 10522624,
+          "sha256": "03d445237d519ac48cd9226278a0f07aecd7ac597697697eb64404e1d51b3c5a",
+          "proxy_version": "0.1.0"
+        },
+        {
+          "path": "archive/0.2.4/.DS_Store",
+          "mode": "100644",
+          "git_blob": "ce625eabc46f3d942a6222cba2dd9d83064f3001",
+          "size": 8196,
+          "sha256": "34f46b022d404f2ba136a1eb16b1e0ca1050147b1aa495fd90d0489da849f044"
+        },
+        {
+          "path": "archive/0.2.4/README.en.md",
+          "mode": "100644",
+          "git_blob": "cbe331afde28d6e51b448cdbe5d946d199612240",
+          "size": 15545,
+          "sha256": "d01d4828ca1cbd8bc1dc0d9df0d2ea4099ce63dfa6dbb2075573b354ff49feec"
+        },
+        {
+          "path": "archive/0.2.4/README.md",
+          "mode": "100644",
+          "git_blob": "c3444a0f22937949150799285d0bf5f3a39b96c3",
+          "size": 13831,
+          "sha256": "b052c66b4f6b0f3493a5c8f39272c0b1361abf44b58d4d1405fd37b7064a7403"
+        },
+        {
+          "path": "archive/0.2.4/THIRD_PARTY_NOTICES.txt",
+          "mode": "100644",
+          "git_blob": "3f68bae2ea9f9e6cabdd3cd2a739ffd4c2d29131",
+          "size": 2863,
+          "sha256": "689f743ccf99644abd2992e62e6562b00d0bc07ec508153d3a51f7270e5cc5ee"
+        },
+        {
+          "path": "archive/0.2.4/altnative/dinput8.dll",
+          "mode": "100644",
+          "git_blob": "a00546c88e01531943a6e7953283fffc0e5d3919",
+          "size": 15666496,
+          "sha256": "ef3c3d49c5b5c8a17289c24da9b22885570793d72f3db628fa500f9efdb20489",
+          "proxy_version": "0.2.4"
+        },
+        {
+          "path": "archive/0.2.4/altnative/dxgi.dll",
+          "mode": "100644",
+          "git_blob": "6291c9bd3929ca4c72291015c9fe8d20d8e715bd",
+          "size": 15668032,
+          "sha256": "8d29eddbd7f1c3e272d07f94ab8812a80ef5b7aeb73923320bf9a432ddcf74c0",
+          "proxy_version": "0.2.4"
+        },
+        {
+          "path": "archive/0.2.4/altnative/winhttp.dll",
+          "mode": "100644",
+          "git_blob": "bda9e642f3ffaf58b4dd9c630d7fc5d85e957112",
+          "size": 15674176,
+          "sha256": "1619839e4d1b6145ce9a587ba807f42e64f2b0984af9e81700d42ccf46ff7253",
+          "proxy_version": "0.2.4"
+        },
+        {
+          "path": "archive/0.2.4/altnative/winmm.dll",
+          "mode": "100644",
+          "git_blob": "7166b7feef012399e578a741ed54423665d85b74",
+          "size": 15678272,
+          "sha256": "1004dd4ee0edbe4e1af4c8c7b30d4786bea0f5e7c0412566996b4c2543ae7e36",
+          "proxy_version": "0.2.4"
+        },
+        {
+          "path": "archive/0.2.4/config/presets/sm86-default.ini",
+          "mode": "100644",
+          "git_blob": "f79dc0eee5f7267b1ecdf19dbee50074dcfc8f59",
+          "size": 208,
+          "sha256": "ddf1e36d952c9fe1626b3321957c49f2268a562fcc9e707de6a61d66be9be32e"
+        },
+        {
+          "path": "archive/0.2.4/config/presets/sm86-performance.ini",
+          "mode": "100644",
+          "git_blob": "cec805f86656c8685dd20b8552cde2456bc56d80",
+          "size": 269,
+          "sha256": "0a5cbc9940f699618c09d538f057f5598c0daab62cff58827e5644bbabcfec3a"
+        },
+        {
+          "path": "archive/0.2.4/dlssg_sm86.ini",
+          "mode": "100644",
+          "git_blob": "f68878e557c6be4babf678d16efabe93fd3492c0",
+          "size": 581,
+          "sha256": "fd7f0722194e6e8d8c085327d9826effb411925a69a5e7549d70eff26a9f18b5"
+        },
+        {
+          "path": "archive/0.2.4/docs/NATIVE_INI.md",
+          "mode": "100644",
+          "git_blob": "e3e35f5146cee7e44b7fa80925cc90ac8c74d12a",
+          "size": 3555,
+          "sha256": "3063fe6b4701c07c60ce32bc5a4552b7fa6e6c0c1bcf6238f178c0879037b805"
+        },
+        {
+          "path": "archive/0.2.4/docs/ROADMAP.md",
+          "mode": "100644",
+          "git_blob": "eb25218ba83274ba50f70085d7bc2f34e7db750a",
+          "size": 975,
+          "sha256": "18f13e89649ea1c8e76113ce3c338b0d280ecd67effb0b2ccb41a5fa8a86bb9d"
+        },
+        {
+          "path": "archive/0.2.4/version.dll",
+          "mode": "100644",
+          "git_blob": "50c04d7f4bf26e0419432cc2ae02588c4a303a23",
+          "size": 15667520,
+          "sha256": "c844646d835a7b88ed1382eea80403d38b433f8ac09cf92581c73698c44ae7c2",
+          "proxy_version": "0.2.4"
+        },
+        {
+          "path": "archive/0.3.5/310.1/.DS_Store",
+          "mode": "100644",
+          "git_blob": "11e9d80a6a5b1b94b2769c72ebf6b0e794cac940",
+          "size": 6148,
+          "sha256": "38155ef44ad7040a5b8a0127983acc1af8f2687f85e9eacc60b02df9e77b2df7"
+        },
+        {
+          "path": "archive/0.3.5/310.1/alternatives/README.md",
+          "mode": "100644",
+          "git_blob": "347d7bd7e480cd890475a136eb577436b3e66ece",
+          "size": 2234,
+          "sha256": "2cbfaa5dc8b47c042c487534273714460eb259f00bbad49d06aa6941ce08dbfb"
+        },
+        {
+          "path": "archive/0.3.5/310.1/alternatives/d3d12.dll",
+          "mode": "100644",
+          "git_blob": "5ff8aade6f1aa50cb8fb4c7e16a9ada83e04ae52",
+          "size": 27995424,
+          "sha256": "1b6c39e4e2aa34e216d70d991ecb3d83eb6bdc01fa5e977a2e837f4433f77f2b",
+          "proxy_version": "0.3.5"
+        },
+        {
+          "path": "archive/0.3.5/310.1/alternatives/dbghelp.dll",
+          "mode": "100644",
+          "git_blob": "2807a03584a59aa70a8b7a5e8af522f9b469069a",
+          "size": 28013344,
+          "sha256": "fc58ee19b315732821ea3216d4d360972c38ce076ebc7d730b3f601c0e5c4a2c",
+          "proxy_version": "0.3.5"
+        },
+        {
+          "path": "archive/0.3.5/310.1/alternatives/dinput8.dll",
+          "mode": "100644",
+          "git_blob": "63bf13bca7af88eaeef8b6c938d21212f2aa6533",
+          "size": 27994912,
+          "sha256": "ed56447cefa8b5836ec39116db620c289cac783fba938a9740c7a1b845a6ffaa",
+          "proxy_version": "0.3.5"
+        },
+        {
+          "path": "archive/0.3.5/310.1/alternatives/dxgi.dll",
+          "mode": "100644",
+          "git_blob": "f35a4a829ab0489db700ea7db9cb23bf6180b610",
+          "size": 27995424,
+          "sha256": "682e9a1318c5e2cb4ccf490c6cabfa2f119bf2f4793ced9c68ea56f3a21dc288",
+          "proxy_version": "0.3.5"
+        },
+        {
+          "path": "archive/0.3.5/310.1/alternatives/winmm.dll",
+          "mode": "100644",
+          "git_blob": "3037153d3e852020e2b21db8c48b4ccf71b0a9b9",
+          "size": 28006688,
+          "sha256": "a62e669d2ceae7645cbafe98d1df69892ede07bf78166acf2185a8beb9843a85",
+          "proxy_version": "0.3.5"
+        },
+        {
+          "path": "archive/0.3.5/310.1/version.dll",
+          "mode": "100644",
+          "git_blob": "f360242f177affd48b6e9fda26da2c4faab60104",
+          "size": 27995424,
+          "sha256": "4ba7fecc68e2229193757839f326176a4f0f4325baab3c324007e0ea844e4d17",
+          "proxy_version": "0.3.5"
+        },
+        {
+          "path": "archive/0.3.5/README.en.md",
+          "mode": "100644",
+          "git_blob": "25bb99a489b6f8ddf487be27fc46189a17fd4215",
+          "size": 14818,
+          "sha256": "ff56347f50b3ff14d2fa8f3d35aac24c97a415758d72eb6f418d43e57730d1a9"
+        },
+        {
+          "path": "archive/0.3.5/README.md",
+          "mode": "100644",
+          "git_blob": "8e2086957fc03e6e6a833e44b82cde11b5850693",
+          "size": 13484,
+          "sha256": "b0dd100acc69f4908bdaa135f97eb15da474c6ed89d74dfccc2481fbe5771b9c"
+        },
+        {
+          "path": "archive/0.3.5/THIRD_PARTY_NOTICES.txt",
+          "mode": "100644",
+          "git_blob": "125de4126918c8d93774dd5f54dff29ed08dea30",
+          "size": 3349,
+          "sha256": "ac3b44ab30a4235edd18feca1ab4f802d57c8d3d0ee4878dc77b81a6b127155f"
+        },
+        {
+          "path": "archive/0.3.5/alternatives/README.md",
+          "mode": "100644",
+          "git_blob": "347d7bd7e480cd890475a136eb577436b3e66ece",
+          "size": 2234,
+          "sha256": "2cbfaa5dc8b47c042c487534273714460eb259f00bbad49d06aa6941ce08dbfb"
+        },
+        {
+          "path": "archive/0.3.5/alternatives/d3d12.dll",
+          "mode": "100644",
+          "git_blob": "1867a81e7841a8b10b42ac9930a41f081d2b851d",
+          "size": 30021920,
+          "sha256": "64b7ecc3f6d70011feed8dfaa20ce500522e8b04170142e2a2000146b4d7ac71",
+          "proxy_version": "0.3.5"
+        },
+        {
+          "path": "archive/0.3.5/alternatives/dbghelp.dll",
+          "mode": "100644",
+          "git_blob": "0eff053d2c6a6d24788926f18d425823d2e7b6cf",
+          "size": 30039840,
+          "sha256": "dfe7f44baa68d237dfe040d4b4cfc9bd44b01e661f3051996db1144e6bb388cb",
+          "proxy_version": "0.3.5"
+        },
+        {
+          "path": "archive/0.3.5/alternatives/dinput8.dll",
+          "mode": "100644",
+          "git_blob": "289fcf3219199fb38ad5d9b163ef337f24026d23",
+          "size": 30021408,
+          "sha256": "4fbad08bb9360a1cd1309a82586353484fe64b7220199344ab83fae308176c6b",
+          "proxy_version": "0.3.5"
+        },
+        {
+          "path": "archive/0.3.5/alternatives/dxgi.dll",
+          "mode": "100644",
+          "git_blob": "ef9640b5c41fecd016b394d2adad0ab1e48f4553",
+          "size": 30021920,
+          "sha256": "52e67020a725c74d5dee62aee4dc166a2f4e5c3adabf04ecab3005ab968fc24d",
+          "proxy_version": "0.3.5"
+        },
+        {
+          "path": "archive/0.3.5/alternatives/winmm.dll",
+          "mode": "100644",
+          "git_blob": "91151d196d7ede5959693f791630ed03fc194607",
+          "size": 30033184,
+          "sha256": "bc3cef25c1ccbbdccdd93db9fae845104bb6c71fd433240e26641881a7e46658",
+          "proxy_version": "0.3.5"
+        },
+        {
+          "path": "archive/0.3.5/dlssg_sm86.ini",
+          "mode": "100644",
+          "git_blob": "2c97d64f2239b7d511f7d0a36c16e149dd3329f6",
+          "size": 3548,
+          "sha256": "2616857ee29ec61e33c8b52e1b50f4c93cb5339adbb13b73f0ae71a722427a43"
+        },
+        {
+          "path": "archive/0.3.5/docs/INSTALL.en.md",
+          "mode": "100644",
+          "git_blob": "8554bfcb9219f417bbcfce2453c9ebe1f2d23cd1",
+          "size": 56227,
+          "sha256": "7320384843f69b0018aa1a4c3ecb3474fa64e1abce8dfeb9dd6623658c590099"
+        },
+        {
+          "path": "archive/0.3.5/docs/INSTALL.md",
+          "mode": "100644",
+          "git_blob": "409e68306b212454d73d424279e85f6887b60239",
+          "size": 52529,
+          "sha256": "bf1b428a90187ee02472c6469b1f69751333d9dbb32c733bde4cd76f4064d786"
+        },
+        {
+          "path": "archive/0.3.5/version.dll",
+          "mode": "100644",
+          "git_blob": "efd92261f2b74e0a0fb927d74bce7a1c0c2413f7",
+          "size": 30021920,
+          "sha256": "c3934a09399f022504227c72df0bf8c0de55f9a08880dddde898c5262cefa838",
+          "proxy_version": "0.3.5"
+        },
+        {
+          "path": "dlssg_sm86.ini",
+          "mode": "100644",
+          "git_blob": "dd2111c35ba5cca30e8d3a7e03e48767319b211f",
+          "size": 2497,
+          "sha256": "db5b195d65e3ebd76401ee17789729b6e038818e68d198e32e083aca1d112830"
+        },
+        {
+          "path": "dlssg_sm86/backend/sm86_backend.dll",
+          "mode": "100644",
+          "git_blob": "8db8afe2b347c4b0a7f6b6f23ad471aba0f0630f",
+          "size": 2777328,
+          "sha256": "bc2cb4a266c8248cf77c02eddb2da6f32a04b3f52f7c5d339403dad84a3da10f"
+        },
+        {
+          "path": "dlssg_sm86/kernels/fg_kernels.dll",
+          "mode": "100644",
+          "git_blob": "64c593d8f6391b413f24a8339b0a803ecb70e0b0",
+          "size": 19995888,
+          "sha256": "d57cbe0edb456da92fe61220a881b176e2d88190c1e4723f846842205dfa3bbf"
+        },
+        {
+          "path": "dlssg_sm86/runtime/nvngx_dlssg.dll",
+          "mode": "100644",
+          "git_blob": "4902d6f750aefe978065429d8dcea6c5cfbbd298",
+          "size": 7506544,
+          "sha256": "cadee1aa6db3907babdc3285da2aebc4553d92b89c38ba3eae8abd8bba1bea72"
+        },
+        {
+          "path": "dlssg_sm86/xefg/xefg_kernels.dll",
+          "mode": "100644",
+          "git_blob": "e795c32d391f69f0d145df30ab2e683bdc20533a",
+          "size": 24363248,
+          "sha256": "ffe687a1d9fb68ccecc6a57fe98ab48be317a81a01dd3d51af085c12b77a6b6d"
+        },
+        {
+          "path": "dlssg_sm86ini_Configurator.html",
+          "mode": "100644",
+          "git_blob": "3d170e470cbedc7bdb22f0ddac0f44ec1cb8cca1",
+          "size": 65306,
+          "sha256": "4c2456764f2424196c93c16ba020b3ae23a3b5f94d293a8e08e5f1229b16904a"
+        },
+        {
+          "path": "docs/ARCHITECTURE.md",
+          "mode": "100644",
+          "git_blob": "67dc5eeb1225b9b18b54f051f4ea1834f21e3ff2",
+          "size": 100991,
+          "sha256": "7cd153e1003adb91139e8cffde045428df9c403f8328c0b83390291b94bf3b38"
+        },
+        {
+          "path": "docs/CAPTURE.md",
+          "mode": "100644",
+          "git_blob": "c53e13c6db10c3cca90955668d198049c8f8162b",
+          "size": 42979,
+          "sha256": "3d6f3490d3147f3462cafc2cde3147787b9668978c21905736ef6b9ae8915e99"
+        },
+        {
+          "path": "docs/CAPTURE_SR.md",
+          "mode": "100644",
+          "git_blob": "aa03a38d539026f11df9d170292545b17a9d70f2",
+          "size": 46803,
+          "sha256": "b3fe186b84ad29b8ec5224ab726479d82aac34d159575a3d9b8c4b0689ef2e83"
+        },
+        {
+          "path": "docs/INSTALL.en.md",
+          "mode": "100644",
+          "git_blob": "fc30fa1ffa7488c579f391278596d63eee225a35",
+          "size": 172248,
+          "sha256": "ead723650ab7340192cd3f4db8ae4b2d48da3883741c104eed0301f57bd0b6b3"
+        },
+        {
+          "path": "docs/INSTALL.md",
+          "mode": "100644",
+          "git_blob": "c4ad87372984b33447cbbafe9298b10823b54b1c",
+          "size": 158975,
+          "sha256": "2f0089d118392bf9422a370b1c221a061789f74207aa1303a803d1be6b8049e1"
+        },
+        {
+          "path": "docs/PROJECT.md",
+          "mode": "100644",
+          "git_blob": "8118a6bfa531da03473a20bc9d8f9d812ac0b331",
+          "size": 8446,
+          "sha256": "5867c7a7e0ca14d853826aa632fee7474f6d1055d1437b655522c1df208ecbfc"
+        },
+        {
+          "path": "docs/SIGNING.md",
+          "mode": "100644",
+          "git_blob": "a4b00f42dab90cae45677da625c9248350b9464e",
+          "size": 5414,
+          "sha256": "6261e3144f4a2574bfc86030f4e56f1d03ef4c9c87e47f672d5964bbc5a26686"
+        },
+        {
+          "path": "version.dll",
+          "mode": "100644",
+          "git_blob": "f7acf80c9aef1cfdd9d4c0dc9e604212d80ac3af",
+          "size": 877296,
+          "sha256": "db33d7c17abbe52c0f67a6efccb22831221535368b93d7da174512d53c91d5b6",
+          "proxy_version": "0.4.3"
         }
       ]
     }
